@@ -1,0 +1,1 @@
+Posibilidad de alojar paginas “ocultas” para asistentes a eventos con audios, videos, textos y materiales varios, todo self hosted.

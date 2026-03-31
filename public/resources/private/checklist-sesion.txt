@@ -1,0 +1,3 @@
+Posibilidad de gestión de usuarios y contenido privado.
+
+Contenido privado.

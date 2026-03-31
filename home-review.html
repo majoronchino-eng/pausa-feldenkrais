@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Review</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        background: #f7f2ea;
+        color: #2f261e;
+      }
+
+      .note {
+        max-width: 960px;
+        margin: 0 auto 24px;
+        padding: 16px 18px;
+        background: #fffaf4;
+        border: 1px solid #dbcdbd;
+      }
+
+      .block {
+        max-width: 960px;
+        margin: 0 auto 18px;
+        padding: 18px;
+        background: #ffffff;
+        border: 1px solid #d9ccbc;
+      }
+
+      .label {
+        margin: 0 0 10px;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #8e6b4c;
+      }
+
+      pre {
+        margin: 0;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.55;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="note">
+      <strong>Archivo de revisión</strong>
+      <p>
+        Esto no reemplaza la web real. Es una copia simple de la estructura de la home
+        para que puedas revisar el HTML principal más directo.
+      </p>
+      <p>La web real sigue en <code>src/App.jsx</code> y los estilos en <code>src/styles.css</code>.</p>
+    </div>
+
+    <div class="block">
+      <p class="label">Header</p>
+      <pre>
+&lt;header class="topbar"&gt;
+  &lt;a class="brand" href="#inicio"&gt;
+    &lt;span class="brand-mark"&gt;MF&lt;/span&gt;
+    &lt;span class="brand-copy"&gt;
+      &lt;span class="brand-title"&gt;METODO FELDENKRAIS&lt;/span&gt;
+      &lt;span class="brand-names"&gt;Marcela Bretschneider y Angie Junquera&lt;/span&gt;
+    &lt;/span&gt;
+  &lt;/a&gt;
+
+  &lt;nav class="nav"&gt;
+    &lt;a href="#sobre-marcela"&gt;QUIENES SOMOS&lt;/a&gt;
+    &lt;a href="#que-ofrece"&gt;COMO TRABAJAMOS&lt;/a&gt;
+    &lt;a href="#beneficios"&gt;COMO TE PODEMOS AYUDAR&lt;/a&gt;
+    &lt;a href="#testimonios"&gt;TESTIMONIOS&lt;/a&gt;
+    &lt;a href="#talleres"&gt;TALLERES&lt;/a&gt;
+    &lt;a href="#contacto"&gt;CONTACTO&lt;/a&gt;
+  &lt;/nav&gt;
+
+  &lt;div class="topbar-actions"&gt;
+    &lt;div class="language-switcher"&gt;
+      &lt;button class="active"&gt;ES&lt;/button&gt;
+      &lt;button&gt;EN&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Hero</p>
+      <pre>
+&lt;section class="hero section" id="inicio"&gt;
+  &lt;div class="hero-copy hero-copy-single"&gt;
+    &lt;p class="eyebrow"&gt;Método Feldenkrais&lt;/p&gt;
+    &lt;h1&gt;Asistimos, acompañamos y educamos a las personas a través del Método Feldenkrais&lt;/h1&gt;
+    &lt;p class="hero-description"&gt;Descubrí cómo podés moverte mejor y con menos esfuerzo.&lt;/p&gt;
+    &lt;p class="hero-secondary"&gt;Sesiones en español y en inglés&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;aside class="hero-panel hero-banner-panel"&gt;
+    &lt;img class="hero-image" src="/instagram/crops/session-photo-1.jpeg" alt="Asistimos, acompañamos y educamos a las personas a través del Método Feldenkrais" /&gt;
+  &lt;/aside&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Quiénes Somos</p>
+      <pre>
+&lt;section class="section section-flow" id="sobre-marcela"&gt;
+  &lt;div class="section-heading section-heading-wide"&gt;
+    &lt;p class="section-kicker"&gt;Quién soy&lt;/p&gt;
+    &lt;h2&gt;Marcela Bretschneider&lt;/h2&gt;
+  &lt;/div&gt;
+
+  &lt;article class="about-band"&gt;
+    &lt;div class="about-band-media"&gt;
+      &lt;img class="about-band-image" src="/marcela-profile.jpg" alt="Marcela Bretschneider" /&gt;
+    &lt;/div&gt;
+    &lt;div class="about-band-copy"&gt;
+      &lt;p&gt;Durante 20 años me dediqué con pasión, entrega y absoluta fascinación a aplicar el Método Feldenkrais en el deporte de alto rendimiento.&lt;/p&gt;
+      &lt;p&gt;Acompañé a atletas en distintos momentos de su carrera, desde sus inicios hasta competencias de altísima exigencia.&lt;/p&gt;
+      &lt;p&gt;En cada proceso confirmé que este enfoque es una herramienta valiosa no solo para el cuerpo, sino también para la mente y el espíritu del deportista.&lt;/p&gt;
+      &lt;p&gt;40 años de experticia en Educación Somática&lt;/p&gt;
+      &lt;p&gt;Assistant Trainer&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/article&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Cómo Trabajamos</p>
+      <pre>
+&lt;section class="section" id="que-ofrece"&gt;
+  &lt;div class="section-heading"&gt;
+    &lt;p class="section-kicker"&gt;Cómo trabajo&lt;/p&gt;
+    &lt;h2&gt;Clases individuales, grupales y talleres&lt;/h2&gt;
+  &lt;/div&gt;
+
+  &lt;div class="offer-grid"&gt;
+    ...
+  &lt;/div&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Cómo Te Podemos Ayudar</p>
+      <pre>
+&lt;section class="section" id="beneficios"&gt;
+  &lt;div class="section-heading"&gt;
+    &lt;p class="section-kicker"&gt;Para qué puede ayudarte&lt;/p&gt;
+    &lt;h2&gt;Dolor, movilidad y bienestar&lt;/h2&gt;
+  &lt;/div&gt;
+
+  &lt;div class="benefits-grid"&gt;
+    ...
+  &lt;/div&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Testimonios</p>
+      <pre>
+&lt;section class="section" id="testimonios"&gt;
+  &lt;div class="section-heading"&gt;
+    &lt;p class="section-kicker"&gt;Testimonios&lt;/p&gt;
+    &lt;h2&gt;Testimonios reales&lt;/h2&gt;
+  &lt;/div&gt;
+
+  &lt;article class="text-panel"&gt;
+    &lt;p&gt;Este espacio queda preparado para sumar testimonios reales y verificados.&lt;/p&gt;
+  &lt;/article&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Talleres</p>
+      <pre>
+&lt;section class="section section-flow" id="talleres"&gt;
+  &lt;div class="section-heading section-heading-wide"&gt;
+    &lt;p class="section-kicker"&gt;Talleres&lt;/p&gt;
+    &lt;h2&gt;Talleres y encuentros&lt;/h2&gt;
+    &lt;p&gt;Talleres / eventos&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;div class="content-grid-two"&gt;
+    ...
+  &lt;/div&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+
+    <div class="block">
+      <p class="label">Contacto</p>
+      <pre>
+&lt;section class="section section-flow" id="contacto"&gt;
+  &lt;div class="section-heading section-heading-wide"&gt;
+    &lt;p class="section-kicker"&gt;Contacto&lt;/p&gt;
+    &lt;h2&gt;Hablemos&lt;/h2&gt;
+    &lt;p&gt;WhatsApp directo, formulario simple y Calendly opcional&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;div class="content-grid-two"&gt;
+    ...
+  &lt;/div&gt;
+&lt;/section&gt;
+      </pre>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+Desarrollo de sitio web estético y robusto en wordpress y DIVI, estructurado en secciones independientes con la posibilidad de inscripción a eventos vía formulario y automatización de mails con mailrelay u otro.

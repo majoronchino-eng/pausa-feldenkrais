@@ -1,0 +1,1 @@
+se asume que los asistentes enviaran comprobante de pagos por mail o wsp.

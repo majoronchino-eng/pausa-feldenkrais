@@ -1,0 +1,4 @@
+Videos instructivos para carga de eventos futuros.
+
+Inscripción a eventos vía formulario
+automatización de mails con mailrelay u otro.
